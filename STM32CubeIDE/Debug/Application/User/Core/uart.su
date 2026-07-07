@@ -1,0 +1,2 @@
+../Application/User/Core/uart.c:15:6:UART_SendString	16	static
+../Application/User/Core/uart.c:26:6:UART_GetChar	16	static

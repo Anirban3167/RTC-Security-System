@@ -1,0 +1,6 @@
+../Application/User/Core/rtc.c:10:17:toTotalSeconds	1
+../Application/User/Core/rtc.c:16:12:IsInAlarmWindow	6
+../Application/User/Core/rtc.c:35:6:RTC_SetCurrentTime	1
+../Application/User/Core/rtc.c:52:6:RTC_GetCurrentTime	1
+../Application/User/Core/rtc.c:58:5:RTC_CheckAlarmEnable	2
+../Application/User/Core/rtc.c:69:5:RTC_CheckAlarmDisable	2

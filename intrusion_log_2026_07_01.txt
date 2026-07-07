@@ -1,0 +1,15 @@
+09:15:10 - Intrusion detected at VAULT
+09:00:06 - Intrusion detected at VAULT
+09:00:10 - Intrusion detected at VAULT
+09:00:16 - Intrusion detected at VAULT
+10:00:07 - Intrusion detected at VAULT
+10:00:11 - Intrusion detected at VAULT
+10:00:16 - Intrusion detected at VAULT
+10:00:06 - Intrusion detected at VAULT
+19:00:06 - Intrusion detected at ENTRY
+19:00:13 - Intrusion detected at ENTRY
+19:00:18 - Intrusion detected at ENTRY
+19:00:45 - Intrusion detected at ENTRY
+11:00:09 - Intrusion detected at VAULT
+11:00:14 - Intrusion detected at VAULT
+11:00:19 - Intrusion detected at VAULT

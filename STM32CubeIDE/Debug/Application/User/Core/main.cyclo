@@ -1,0 +1,16 @@
+C:/Users/Riya Maheshwari/OneDrive/Desktop/RTC_Security_System/RTC_test/Core/Src/main.c:63:5:_write	2
+C:/Users/Riya Maheshwari/OneDrive/Desktop/RTC_Security_System/RTC_test/Core/Src/main.c:71:13:ReadTimeFromUART	2
+C:/Users/Riya Maheshwari/OneDrive/Desktop/RTC_Security_System/RTC_test/Core/Src/main.c:85:13:PrintStatus	1
+C:/Users/Riya Maheshwari/OneDrive/Desktop/RTC_Security_System/RTC_test/Core/Src/main.c:96:13:BuzzerOn	1
+C:/Users/Riya Maheshwari/OneDrive/Desktop/RTC_Security_System/RTC_test/Core/Src/main.c:97:13:BuzzerOff	1
+C:/Users/Riya Maheshwari/OneDrive/Desktop/RTC_Security_System/RTC_test/Core/Src/main.c:98:13:LedOn	1
+C:/Users/Riya Maheshwari/OneDrive/Desktop/RTC_Security_System/RTC_test/Core/Src/main.c:99:13:LedOff	1
+C:/Users/Riya Maheshwari/OneDrive/Desktop/RTC_Security_System/RTC_test/Core/Src/main.c:105:13:UART_FlushRX	2
+C:/Users/Riya Maheshwari/OneDrive/Desktop/RTC_Security_System/RTC_test/Core/Src/main.c:127:5:main	21
+C:/Users/Riya Maheshwari/OneDrive/Desktop/RTC_Security_System/RTC_test/Core/Src/main.c:336:6:SystemClock_Config	4
+C:/Users/Riya Maheshwari/OneDrive/Desktop/RTC_Security_System/RTC_test/Core/Src/main.c:367:13:MX_I2C1_Init	5
+C:/Users/Riya Maheshwari/OneDrive/Desktop/RTC_Security_System/RTC_test/Core/Src/main.c:407:13:MX_RTC_Init	5
+C:/Users/Riya Maheshwari/OneDrive/Desktop/RTC_Security_System/RTC_test/Core/Src/main.c:443:13:MX_USART2_UART_Init	2
+C:/Users/Riya Maheshwari/OneDrive/Desktop/RTC_Security_System/RTC_test/Core/Src/main.c:468:13:MX_TIM2_Init	3
+C:/Users/Riya Maheshwari/OneDrive/Desktop/RTC_Security_System/RTC_test/Core/Src/main.c:499:13:MX_GPIO_Init	1
+C:/Users/Riya Maheshwari/OneDrive/Desktop/RTC_Security_System/RTC_test/Core/Src/main.c:521:6:Error_Handler	1
