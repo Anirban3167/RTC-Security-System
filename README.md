@@ -8,6 +8,21 @@ This project consists of:
 1. **Python GUI (Tkinter)**: A desktop application acting as the control panel. It allows users to set alarm schedules, monitor live UART logs, and visualize the bank's floor plan with dynamic alerts (e.g., flash and ripple effects upon intrusion).
 2. **STM32 Firmware (C)**: Embedded code for the STM32 L476RG. It leverages a VL53L8CX Time-of-Flight (ToF) proximity sensor for detecting unauthorized access, an RTC (Real-Time Clock) for time-based alarm scheduling, and a buzzer/LED for physical alerts.
 
+## Project Structure
+```
+bank-security-system/
+├── firmware/
+│   ├── main.c              # STM32 main application logic
+│   ├── vl53l8cx_uld_driver/ # ToF sensor driver files
+│   └── Inc/ Src/           # HAL headers and sources
+├── gui/
+│   └── bank_security_gui.py # Python Tkinter control panel
+├── docs/
+│   └── circuit_diagram.png  # (optional) wiring/connection diagram
+└── README.md
+```
+
+
 ## Features
 
 - **Real-Time Monitoring**: Proximity sensing using the VL53L8CX ToF sensor to detect intruders within a specified threshold (e.g., < 300mm).
